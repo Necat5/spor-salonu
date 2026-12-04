@@ -2,7 +2,7 @@
 
 **Ders:** MBLP213 Web Programlama (2026-2027 Güz Dönemi Final Projesi)  
 **Hazırlayan:** Necat Büyük  
-**Canlı Site Bağlantısı:** https://Necat5.github.io/spor-salonu/
+**Canlı Site Bağlantısı:** https://necat5.github.io/spor-salonu/
 
 ## Proje Amacı
 Necat Büyük Fitness Kulübü web sitesi; üyelerin ve yeni ziyaretçilerin kulüp olanaklarını inceleyebileceği, grup derslerini kategori ve zorluk seviyesine göre filtreleyebileceği, kendi antrenman programlarını oluşturabileceği, vücut kitle indeksi (VKİ) ile günlük kalori/makro ihtiyaçlarını hesaplayabileceği ve ücretsiz deneme dersi randevusu alabileceği çok sayfalı, mobil uyumlu bir web uygulamasıdır.
@@ -15,4 +15,4 @@ Necat Büyük Fitness Kulübü web sitesi; üyelerin ve yeni ziyaretçilerin kul
 * **Harici API (`fetch`):** Open-Meteo API üzerinden İstanbul anlık sıcaklık verisinin çekilerek kullanıcıya dinamik antrenman önerisi sunulması.
 
 ## Ekran Görüntüleri
-*(Not: Canlı siteyi açtıktan sonra masaüstü ve mobil ekran görüntülerini `images/` klasörüne ekleyip buraya bağlayabilirsin.)*
+![Ana Sayfa Görünümü](images/ekran1.png)
