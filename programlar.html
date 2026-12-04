@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NECAT BÜYÜK FITNESS | Programlar, Takvim ve Üyelik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-icerik">
+      <a href="index.html" class="logo"><i class="bi bi-lightning-charge-fill"></i> NECAT <span>BÜYÜK</span></a>
+      <button class="mobil-menu-btn" id="mobilMenuBtn" aria-label="Menüyü Aç/Kapat"><i class="bi bi-list"></i></button>
+      <nav class="ana-nav" id="anaNav">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="programlar.html" class="aktif">Programlar & Üyelik</a></li>
+          <li><a href="antrenorler.html">Eğitmenler</a></li>
+          <li><a href="iletisim.html">Ücretsiz Deneme</a></li>
+        </ul>
+      </nav>
+      <div class="header-aksiyonlar">
+        <button id="temaBtn" class="tema-btn" title="Temayı Değiştir"><i class="bi bi-moon-stars-fill"></i> <span>Karanlık</span></button>
+        <a href="iletisim.html" class="btn btn-ana btn-kucuk">Üye Ol</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container bolum">
+    <section>
+      <div class="bolum-ust">
+        <span class="alt-etiket">NECAT BÜYÜK ANTRENMAN KATALOĞU</span>
+        <h1 class="bolum-baslik">Grup Dersleri ve Uzmanlık Programları</h1>
+      </div>
+
+      <div class="filtre-alani">
+        <div class="arama-kutu">
+          <i class="bi bi-search"></i>
+          <input type="text" id="dersArama" placeholder="Ders adı veya eğitmen ara (Örn: Kick Boks, Burak)...">
+        </div>
+        <select id="kategoriFiltre">
+          <option value="hepsi">Tüm Kategoriler</option>
+          <option value="Kardiyo">Kardiyo & Yağ Yakımı</option>
+          <option value="Guc">Güç & Dayanıklılık</option>
+          <option value="Esneklik">Esneklik & Denge</option>
+        </select>
+        <select id="seviyeFiltre">
+          <option value="hepsi">Tüm Seviyeler</option>
+          <option value="Baslangic">Başlangıç</option>
+          <option value="Orta">Orta Seviye</option>
+          <option value="Ileri">İleri Seviye</option>
+        </select>
+      </div>
+
+      <div id="dersListesi" class="kart-grid"></div>
+    </section>
+
+    <section class="secilenler-kutusu">
+      <div class="secilenler-baslik">
+        <div>
+          <h2><i class="bi bi-bookmark-check-fill"></i> Kişisel Antrenman Programım (<span id="secilenSayisi">0</span>)</h2>
+          <p class="kucuk-not">Seçtiğiniz dersler tarayıcınıza kaydedilir, sayfayı yenileseniz bile silinmez.</p>
+        </div>
+        <button type="button" id="listeyiTemizleBtn" class="btn btn-tehlike"><i class="bi bi-trash3"></i> Listeyi Temizle</button>
+      </div>
+      <ul id="secilenProgramListesi" class="secilen-liste"></ul>
+    </section>
+
+    <section class="bolum">
+      <div class="bolum-ust">
+        <span class="alt-etiket">HAFTALIK ÇİZELGE</span>
+        <h2 class="bolum-baslik">Necat Büyük Canlı Stüdyo Ders Saatleri</h2>
+      </div>
+      <div class="tablo-kapsayici">
+        <table class="ders-tablosu">
+          <thead>
+            <tr>
+              <th>Saat</th>
+              <th>Pazartesi</th>
+              <th>Çarşamba</th>
+              <th>Cuma</th>
+              <th>Cumartesi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>10:00</strong></td>
+              <td>Reformer Pilates</td>
+              <td>Dinamik Yoga</td>
+              <td>Reformer Pilates</td>
+              <td>CrossFit Kondisyon</td>
+            </tr>
+            <tr>
+              <td><strong>14:00</strong></td>
+              <td>Full Body Güç</td>
+              <td>HIIT Yağ Yakımı</td>
+              <td>Full Body Güç</td>
+              <td>Kick Boks</td>
+            </tr>
+            <tr>
+              <td><strong>18:30</strong></td>
+              <td>HIIT Yağ Yakımı</td>
+              <td>Kick Boks</td>
+              <td>CrossFit Kondisyon</td>
+              <td>Dinamik Yoga</td>
+            </tr>
+            <tr>
+              <td><strong>20:00</strong></td>
+              <td>Kick Boks</td>
+              <td>CrossFit Kondisyon</td>
+              <td>HIIT Yağ Yakımı</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="bolum-ust">
+        <span class="alt-etiket">ESNEK ÜYELİK</span>
+        <h2 class="bolum-baslik">Sana En Uygun Paketi Seç</h2>
+        <div class="fiyat-gecis">
+          <span>Aylık Ödeme</span>
+          <label class="switch">
+            <input type="checkbox" id="yillikToggle">
+            <span class="slider"></span>
+          </label>
+          <span>12 Aylık Peşin <strong class="indirim-rozet">%25 İndirim</strong></span>
+        </div>
+      </div>
+
+      <div class="kart-grid">
+        <article class="paket-kart">
+          <div>
+            <h3>Başlangıç Paketi</h3>
+            <p class="fiyat"><span class="fiyat-deger" data-aylik="1400" data-yillik="1050">1.400</span> ₺ <span class="periyot">/ Ay</span></p>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Fitness & Kardiyo alanı sınırsız</li>
+              <li><i class="bi bi-check-circle-fill"></i> İlk gün InBody vücut analizi</li>
+              <li><i class="bi bi-check-circle-fill"></i> Ücretsiz soyunma dolabı</li>
+              <li class="pasif"><i class="bi bi-x-circle"></i> Grup dersleri dahil değil</li>
+            </ul>
+          </div>
+          <a href="iletisim.html" class="btn btn-ikincil tam-genislik">Paketi Seç</a>
+        </article>
+
+        <article class="paket-kart populer">
+          <span class="etiket">EN ÇOK TERCİH EDİLEN</span>
+          <div>
+            <h3>Pro Performans</h3>
+            <p class="fiyat"><span class="fiyat-deger" data-aylik="2000" data-yillik="1500">2.000</span> ₺ <span class="periyot">/ Ay</span></p>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Fitness + Tüm Grup Dersleri</li>
+              <li><i class="bi bi-check-circle-fill"></i> Aylık InBody ölçümü & program</li>
+              <li><i class="bi bi-check-circle-fill"></i> Ayda 2 kez misafir getirme hakkı</li>
+              <li><i class="bi bi-check-circle-fill"></i> Sauna & dinlenme alanı erişimi</li>
+            </ul>
+          </div>
+          <a href="iletisim.html" class="btn btn-ana tam-genislik">Hemen Başvur</a>
+        </article>
+
+        <article class="paket-kart">
+          <div>
+            <h3>VIP Personal Training</h3>
+            <p class="fiyat"><span class="fiyat-deger" data-aylik="3600" data-yillik="2700">3.600</span> ₺ <span class="periyot">/ Ay</span></p>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Pro Paket tüm ayrıcalıklar</li>
+              <li><i class="bi bi-check-circle-fill"></i> Haftada 3 gün birebir eğitmen</li>
+              <li><i class="bi bi-check-circle-fill"></i> Kişisel makro & beslenme planı</li>
+              <li><i class="bi bi-check-circle-fill"></i> Özel havlu ve spor çantası servisi</li>
+            </ul>
+          </div>
+          <a href="iletisim.html" class="btn btn-ikincil tam-genislik">Paketi Seç</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="dersModal" class="modal-arka" aria-hidden="true">
+    <div class="modal-icerik">
+      <button type="button" id="modalKapatBtn" class="modal-kapat" aria-label="Kapat">&times;</button>
+      <span id="modalEtiket" class="ders-etiket"></span>
+      <h2 id="modalBaslik"></h2>
+      <p id="modalAciklama" class="modal-metin"></p>
+      <div class="modal-detay-grid">
+        <div><strong>Eğitmen:</strong> <span id="modalEgitmen"></span></div>
+        <div><strong>Süre:</strong> <span id="modalSure"></span></div>
+        <div><strong>Yakılan Kalori:</strong> <span id="modalKalori"></span></div>
+        <div><strong>Ekipman:</strong> <span id="modalEkipman"></span></div>
+      </div>
+      <button type="button" id="modalProgramaEkleBtn" class="btn btn-ana tam-genislik">+ Bu Dersi Programıma Ekle</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><i class="bi bi-lightning-charge-fill"></i> NECAT <span>BÜYÜK</span></a>
+        <p class="footer-aciklama">Necat Büyük Fitness Kulübü — Bilimsel antrenman yöntemleri, modern ekipmanlar ve güçlü topluluk desteğiyle sağlıklı yaşam merkezi.</p>
+      </div>
+      <div>
+        <h4>Hızlı Bağlantılar</h4>
+        <ul class="footer-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="programlar.html">Programlar & Üyelik</a></li>
+          <li><a href="antrenorler.html">Eğitmen Kadrosu</a></li>
+          <li><a href="iletisim.html">Ücretsiz Deneme</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Çalışma Saatleri</h4>
+        <p>Hafta İçi: 07:00 – 23:00</p>
+        <p>Hafta Sonu: 09:00 – 21:00</p>
+        <p class="footer-adres"><i class="bi bi-geo-alt-fill"></i> Kadıköy / İstanbul</p>
+      </div>
+    </div>
+    <div class="footer-alt">
+      <p>&copy; 2026 Necat Büyük Fitness Kulübü. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
